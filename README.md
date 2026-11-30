@@ -34,5 +34,5 @@ Chinese agent skills and open-source tools, built in real daily workflows. MIT l
 - 全部是自有作品，统一 MIT 许可；纯文本和脚本，不带二进制
 - 这些技能在 SkillHub 同步发布，累计被下载上百万次
 - 各项目对系统、依赖、是否联网的要求不一样，以各自的 README 为准
-- 使用效果因项目和环境而异，风险自担，免责声明在各仓库里
+- 使用效果因项目和环境而异，风险自担
 - 有问题、想提建议，到对应仓库提 issue
